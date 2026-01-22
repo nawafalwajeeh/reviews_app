@@ -1,0 +1,1560 @@
+=== Hardcoded String Audit ===
+
+
+c:\Users\pro\StudioProjects\reviews_app\lib\common\widgets\images\place_image_slider.dart (1 potential strings):
+  [282] Video
+
+c:\Users\pro\StudioProjects\reviews_app\lib\common\widgets\list_tiles\user_profile_tile.dart (1 potential strings):
+  [109] Guest User
+
+c:\Users\pro\StudioProjects\reviews_app\lib\common\widgets\place\payment\payment_method_content.dart (10 potential strings):
+  [21] Select Payment Method
+  [27] Kuraimi Bank
+  [34] Paypal
+  [41] Google Pay
+  [48] Apple Pay
+  [55] VISA
+  [62] Master Card
+  [69] Paytm
+  [76] Paystack
+  [83] Credit Card
+
+c:\Users\pro\StudioProjects\reviews_app\lib\common\widgets\place\payment\premium_badge.dart (1 potential strings):
+  [33] PREMIUM
+
+c:\Users\pro\StudioProjects\reviews_app\lib\common\widgets\post\post_card.dart (1 potential strings):
+  [360] Video
+
+c:\Users\pro\StudioProjects\reviews_app\lib\common\widgets\shimmers\big_card_shimmer.dart (1 potential strings):
+  [90] View Details
+
+c:\Users\pro\StudioProjects\reviews_app\lib\common\widgets\texts\category_name_text.dart (65 potential strings):
+  [127] Restaurants
+  [129] Cafes
+  [131] Bars & Pubs
+  [133] Nightclubs
+  [135] Bakeries
+  [137] Dessert Shops
+  [139] Food Trucks
+  [143] Hotels
+  [145] Motels
+  [147] Hostels
+  [149] Apartments
+  [151] Housing Communities
+  [155] Hospitals
+  [157] Clinics
+  [159] Pharmacies
+  [161] Dentists
+  [163] Therapy Centers
+  [165] Veterinarians
+  [169] Schools
+  [171] Universities
+  [173] Libraries
+  [175] Museums
+  [177] Art Galleries
+  [179] Historical Sites
+  [183] Parks
+  [185] Playgrounds
+  [187] Stadiums
+  [189] Theatres
+  [191] Movie Theatres
+  [193] Gyms
+  [195] Spas
+  [197] Fitness Studios
+  [201] Malls
+  [203] Supermarkets
+  [205] Convenience Stores
+  [207] Electronics Stores
+  [209] Clothing Stores
+  [211] Bookstores
+  [213] Hardware Stores
+  [215] Pet Stores
+  [219] Gas Stations
+  [221] Car Repair
+  [223] Banks
+  [225] ATMs
+  [227] Post Offices
+  [229] Laundromats
+  [231] Dry Cleaners
+  [233] Hair Salons
+  [235] Barbershops
+  [239] Bus Stops
+  [241] Train Stations
+  [243] Airports
+  [245] Parking Lots
+  [247] Car Rental
+  [251] Police Stations
+  [253] Fire Stations
+  [255] Government Offices
+  [259] Churches
+  [261] Mosques
+  [263] Temples
+  [267] Offices & Coworking
+  [269] Factories & Industrial
+  [271] Conference Centers
+  [275] Other
+  [287] Other
+
+c:\Users\pro\StudioProjects\reviews_app\lib\common\widgets\texts\section_heading.dart (1 potential strings):
+  [9] View All
+
+c:\Users\pro\StudioProjects\reviews_app\lib\common\widgets\video\video_player_widget.dart (18 potential strings):
+  [112] Initialization finished for stale URL: $currentUrl. Ignoring.
+  [123] Unknown video error
+  [159] Invalid video source or unsupported format.
+  [216] ${duration.inHours}:${duration.inMinutes.remainder(60).toString().padLeft(2,
+  [216] )}:${duration.inSeconds.remainder(60).toString().padLeft(2,
+  [218] ${duration.inMinutes.remainder(60)}:${duration.inSeconds.remainder(60).toString().padLeft(2,
+  [228] Video URL changed from ${oldWidget.videoUrl} to ${widget.videoUrl}. Re-initializing...
+  [380] Failed to load video
+  [411] Retry Loading
+  [566] Decrease Volume
+  [612] Increase Volume
+  [696] Muted
+  [696] ${(_volume * 100).toInt()}%
+  [728] Settings
+  [740] Playback Speed
+  [745] Playback Speed
+  [764] Quality
+  [769] Quality
+
+c:\Users\pro\StudioProjects\reviews_app\lib\data\abstract\base_data_table_controller.dart (6 potential strings):
+  [131] Delete Item
+  [132] Are you sure you want to delete this item?
+  [162] Cancel
+  [189] Item Deleted
+  [190] Your Item has been Deleted
+  [194] Oh Snap!
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\authentication\screens\signup\widgets\terms_conditions_checkbox.dart (3 potential strings):
+  [38] ${locale.iAgreeTo}
+  [42] ${locale.privacyPolicy}
+  [58] ${locale.and}
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\chat\screens\chat_list_screen.dart (4 potential strings):
+  [179] Suggested Creators
+  [324] avatar_${user.id}
+  [480] ${time.hour}:${time.minute.toString().padLeft(2,
+  [486] Yesterday
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\chat\screens\chat_screen.dart (2 potential strings):
+  [67] avatar_${targetUser.id}
+  [152] Error: ${snapshot.error}
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\personalization\screens\address\add_new_address.dart (2 potential strings):
+  [176] Map_
+  [230] ${selectedAddress.latitude.toStringAsFixed(6)}, ${selectedAddress.longitude.toStringAsFixed(6)}
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\personalization\screens\locale\select_language.dart (162 potential strings):
+  [145] Arabic
+  [146] Arabe
+  [147] Arabisch
+  [148] Árabe
+  [153] Árabe
+  [154] Arabo
+  [155] Арабский
+  [165] English
+  [166] Anglais
+  [167] Englisch
+  [168] Inglés
+  [173] Inglês
+  [174] Inglese
+  [175] Английский
+  [185] French
+  [186] Français
+  [187] Französisch
+  [188] Francés
+  [193] Francês
+  [194] Francese
+  [195] Французский
+  [205] German
+  [206] Allemand
+  [207] Deutsch
+  [208] Alemán
+  [213] Alemão
+  [214] Tedesco
+  [215] Немецкий
+  [225] Spanish
+  [226] Espagnol
+  [227] Spanisch
+  [228] Español
+  [233] Espanhol
+  [234] Spagnolo
+  [235] Испанский
+  [245] Hindi
+  [246] Hindi
+  [247] Hindi
+  [248] Hindi
+  [253] Hindi
+  [254] Hindi
+  [255] Хинди
+  [265] Korean
+  [266] Coréen
+  [267] Koreanisch
+  [268] Coreano
+  [273] Coreano
+  [274] Coreano
+  [275] Корейский
+  [285] Chinese
+  [286] Chinois
+  [287] Chinesisch
+  [288] Chino
+  [293] Chinês
+  [294] Cinese
+  [295] Китайский
+  [305] Japanese
+  [306] Japonais
+  [307] Japanisch
+  [308] Japonés
+  [313] Japonês
+  [314] Giapponese
+  [315] Японский
+  [325] Portuguese
+  [326] Portugais
+  [327] Portugiesisch
+  [328] Portugués
+  [333] Português
+  [334] Portoghese
+  [335] Португальский
+  [345] Italian
+  [346] Italien
+  [347] Italienisch
+  [348] Italiano
+  [353] Italiano
+  [354] Italiano
+  [355] Итальянский
+  [365] Russian
+  [366] Russe
+  [367] Russisch
+  [368] Ruso
+  [373] Russo
+  [374] Russo
+  [375] Русский
+  [411] Unknown
+  [561] Bientôt disponible
+  [563] Demnächst verfügbar
+  [565] Próximamente
+  [567] जल्द ही आ रहा है
+  [569] 곧 제공될 예정입니다
+  [575] Em breve
+  [577] Prossimamente
+  [579] Скоро будет
+  [581] Coming Soon
+  [612] Choose the language
+  [614] Select your preferred language below. This helps us serve you better.
+  [615] Continue
+  [618] Search
+  [630] اللغة الحالية
+  [632] Langue actuelle
+  [634] Aktuelle Sprache
+  [636] Idioma actual
+  [638] वर्तमान भाषा
+  [640] 현재 언어
+  [646] Idioma atual
+  [648] Lingua corrente
+  [650] Текущий язык
+  [652] Current Language
+  [659] كل اللغات
+  [661] Toutes les langues
+  [663] Alle Sprachen
+  [665] Todos los idiomas
+  [667] सभी भाषाएँ
+  [669] 모든 언어
+  [675] Todos os idiomas
+  [677] Tutte le lingue
+  [679] Все языки
+  [681] All Languages
+  [773] Language changed successfully
+  [779] IsFirstTime
+  [907] Tajawal
+  [907] Poppins
+  [930] Tajawal
+  [930] Poppins
+  [962] Tajawal
+  [962] Poppins
+  [1014] Tajawal
+  [1014] Poppins
+  [1117] Tajawal
+  [1117] Poppins
+  [1128] Tajawal
+  [1128] Poppins
+  [1177] ]?.toLowerCase() ??
+  [1227] لم يتم العثور على لغات
+  [1229] Aucune langue trouvée
+  [1231] Keine Sprachen gefunden
+  [1233] No se encontraron idiomas
+  [1235] कोई भाषा नहीं मिली
+  [1237] 언어를 찾을 수 없습니다
+  [1243] Nenhum idioma encontrado
+  [1245] Nessuna lingua trovata
+  [1247] Языки не найдены
+  [1249] No languages found
+  [1535] Tajawal
+  [1535] Poppins
+  [1545] Default
+  [1552] Tajawal
+  [1552] Poppins
+  [1583] Tajawal
+  [1583] Poppins
+  [1604] Coming Soon
+  [1609] Tajawal
+  [1609] Poppins
+  [1632] Par défaut
+  [1634] Standard
+  [1636] Predeterminado
+  [1646] Padrão
+  [1648] Predefinito
+  [1650] По умолчанию
+  [1652] Default
+  [1721] Tajawal
+  [1721] Poppins
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\personalization\screens\profile\profile.dart (1 potential strings):
+  [184] View Conversations
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\personalization\screens\profile\widgets\change_bio.dart (1 potential strings):
+  [35] Use this specifically for what you do, etc
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\personalization\screens\settings\about_us.dart (29 potential strings):
+  [18] هوية التطبيق
+  [18] App Identity
+  [45] تطبيق المراجعات
+  [45] Reviews App
+  [50] اكتشف، شارك، وقيّم
+  [51] Discover, Share, and Rate
+  [64] Our Mission
+  [66] مهمتنا هي تمكين المستخدمين من العثور على أفضل الأماكن والخدمات من خلال مراجعات حقيقية وتوصيات موثوقة من المجتمع.
+  [67] Our mission is to empower users to find the best places and services through authentic reviews and trusted community recommendations.
+  [74] لماذا تستخدم تطبيقنا؟
+  [74] Why use our app?
+  [80] توصيات ذكية
+  [80] Smart Recommendations
+  [82] نظام ذكي يقترح لك الأماكن بناءً على اهتماماتك.
+  [83] Intelligent system suggests places based on your interests.
+  [88] مجتمع موثوق
+  [88] Trusted Community
+  [90] تواصل مع منشئي محتوى حقيقيين وتابع مراجعاتهم.
+  [91] Connect with real creators and follow their reviews.
+  [96] حفظ المفضلات
+  [96] Smart Wishlist
+  [98] احفظ الأماكن التي تعجبك للعودة إليها لاحقاً بسهولة.
+  [99] Save places you love to easily return to them later.
+  [107] ماذا يمكنك أن تفعل؟
+  [107] What can you do?
+  [109] يمكنك إضافة أماكن جديدة، كتابة مراجعات، نشر صور وفيديوهات، وبناء سمعتك كمنشئ محتوى موثوق في منطقتك.
+  [110] You can add new places, write reviews, post photos and videos, and build your reputation as a trusted creator in your area.
+  [117] الإصدار 1.0.0
+  [117] Version 1.0.0
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\personalization\screens\settings\settings.dart (4 potential strings):
+  [129] عن التطبيق
+  [130] About Us
+  [132] تعرف على هوية التطبيق ومميزاته
+  [133] Learn more about our app and its benefits
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\personalization\screens\settings\upload_data.dart (10 potential strings):
+  [20] Upload Data
+  [33] Main Record
+  [44] Upload Categories
+  [65] Upload Brands
+  [86] Upload Products
+  [107] Upload Banners
+  [122] Relationships
+  [126] Make sure you have already uploaded all the content above.
+  [136] Upload Brands & Categories Relation Data
+  [157] Upload Product Categories Relational Data
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\personalization\screens\settings\widgets\language_switch.dart (1 potential strings):
+  [40] $flag $languageName
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\personalization\screens\wallet\recharge_screen.dart (5 potential strings):
+  [116] ${controller.balance.value.toStringAsFixed(0)} YER
+  [157] ---- ---- ----
+  [178] 0.00 YER
+  [221] Bank transfers & agent deposits
+  [229] Mobile wallet & quick pay
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\creator\creator_details.dart (4 potential strings):
+  [140] Posts
+  [389] Posts
+  [901] Error loading posts: ${snapshot.error}
+  [911] No posts yet
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\creator\creators_screen.dart (2 potential strings):
+  [561] Posts
+  [765] Posts
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\editor\video_editor_screen.dart (4 potential strings):
+  [43] Exporting video...
+  [93] Done
+  [180] ${duration.inMinutes.toString().padLeft(2,
+  [180] )}:${duration.inSeconds.remainder(60).toString().padLeft(2,
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\gallery\image_viewer_screen.dart (2 potential strings):
+  [136] Video saved to gallery
+  [186] Share Media
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\home\widgets\home_appbar.dart (1 potential strings):
+  [48] Gest User
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\home\widgets\home_posts.dart (1 potential strings):
+  [26] No reviews found yet. Be the first to share!
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\map\place_map.dart (3 potential strings):
+  [378] ${center.latitude.toStringAsFixed(4)}°, ${center.longitude.toStringAsFixed(4)}°
+  [393] Zoom ${controller.currentZoomLevel.value.toStringAsFixed(1)}
+  [1079] Lat: ${controller.pickedLocation.value!.latitude.toStringAsFixed(6)}, Lng: ${controller.pickedLocation.value!.longitude.toStringAsFixed(6)}
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\map\widgets\category_filter_sheet.dart (1 potential strings):
+  [80] ${mapController.displayedPlaces.length} ${locale.placesDisplayed}
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\map\widgets\place_bottom_sheet.dart (1 potential strings):
+  [215] ${place.description.substring(0, 100)}...
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\map\widgets\search_filter_bottom_sheet.dart (1 potential strings):
+  [203] ${locale.applyFilters} (${controller.searchFilters.value.activeFilterCount})
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place\add_new_place.dart (1 potential strings):
+  [163] 📸 Tap to select photos • 🎥 Videos optional (max 1 min)
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place\widgets\edit_photo_box.dart (1 potential strings):
+  [301] Videos (Max 5, < 60s)
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place\widgets\filter_bottom_sheet.dart (37 potential strings):
+  [17] Saudi Arabia
+  [17] المملكة العربية السعودية
+  [18] United Arab Emirates
+  [18] الإمارات العربية المتحدة
+  [19] Kuwait
+  [20] Qatar
+  [21] Oman
+  [22] Bahrain
+  [23] Egypt
+  [24] Jordan
+  [25] Lebanon
+  [26] Yemen
+  [27] Iraq
+  [28] Syria
+  [29] Palestine
+  [30] Morocco
+  [31] Algeria
+  [32] Tunisia
+  [33] Libya
+  [34] Sudan
+  [35] United States
+  [35] الولايات المتحدة
+  [36] United Kingdom
+  [36] المملكة المتحدة
+  [121] بالقرب مني
+  [121] Near Me
+  [143] ${isArabic ?
+  [143] } ${controller.searchRadius.value.round()} KM
+  [153] ${controller.searchRadius.value.round()} KM
+  [227] جميع الدول
+  [227] All Countries
+  [249] City
+  [270] City
+  [281] جميع المدن
+  [281] All Cities
+  [296] حسب المنشئ
+  [296] By Creator
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place\widgets\place_payment_section.dart (2 potential strings):
+  [22] Payment Method
+  [23] Change
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place_details\place_details.dart (1 potential strings):
+  [92] Chat
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place_details\widgets\barcode_section.dart (24 potential strings):
+  [162] ${place.title} - QR Code
+  [168] Share Failed
+  [169] Failed to share QR code: $e
+  [189] Permission Required
+  [191] Storage permission is required to save PDF files. Please enable it in app settings.
+  [196] Cancel
+  [203] Open Settings
+  [213] Permission Required
+  [214] Please grant storage permission to save PDF files
+  [233] Could not access downloads directory
+  [252] Success!
+  [253] QR Code PDF saved successfully
+  [262] Save Failed
+  [263] Failed to save QR code: ${e.toString()}
+  [274] File Exists
+  [276] A PDF with this name already exists. Would you like to overwrite it?
+  [279] Cancel
+  [285] Overwrite
+  [306] Success!
+  [307] File overwritten successfully
+  [315] Error
+  [316] Failed to overwrite file: $e
+  [347] Description: ${place.description}
+  [367] Scan to view place details in Reviews App
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place_details\widgets\place_map_section.dart (3 potential strings):
+  [73] ${widget.rating} ⭐
+  [233] Lat: ${widget.latitude.toStringAsFixed(6)}
+  [243] Lng: ${widget.longitude.toStringAsFixed(6)}
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place_details\widgets\place_media_display.dart (3 potential strings):
+  [85] No media available
+  [248] ${allMedia.length}
+  [259] ${videos.length}
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place_details\widgets\place_meta_data.dart (12 potential strings):
+  [238] ${appLocalizations.failedToLaunchPhoneOptions}: $e
+  [254] ${appLocalizations.couldNotMakeCall} $phoneNumber
+  [260] ${appLocalizations.failedToMakeCall}: $e
+  [282] ${appLocalizations.failedToOpenWhatsApp}: $e
+  [295] sms:$phoneNumber?body=
+  [320] ${appLocalizations.couldNotOpenMessagingApp}: ${e.toString()}
+  [566] ${appLocalizations.failedToOpenAppStore}: $e
+  [579] creator_avatar_${place.id}
+  [972] creator_avatar_${place.id}
+  [1410] ${appLocalizations.couldNotLaunchWebsite}: $url
+  [1416] ${appLocalizations.cannotOpenLink}: ${e.toString()}
+  [1425] www.
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place_details\widgets\rating_share.dart (2 potential strings):
+  [109] ${place.title} - Places App
+  [118] Failed to share: ${e.toString()}
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place_reviews\place_comments.dart (1 potential strings):
+  [150] ${locale.comments} (${commentController.comments.length})
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place_reviews\widgets\comment_card.dart (2 potential strings):
+  [217] ${showReplies ?
+  [217] } $totalReplies ${totalReplies == 1 ?
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\place_reviews\widgets\comment_input_field.dart (1 potential strings):
+  [76] Replying to ${widget.replyTarget}
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\posts\add_new_post.dart (16 potential strings):
+  [67] Share your detailed experience with the world
+  [75] Post Title
+  [82] Give your post a catchy title...
+  [95] Mention a Place (Optional)
+  [127] Select a place
+  [153] Photos
+  [159] Rating
+  [185] Your Experience
+  [191] Describe your experience in detail...
+  [206] Categories
+  [238] Review Options
+  [242] Post Anonymously
+  [244] Hide your name and profile picture
+  [253] Recommend to Friends
+  [255] Visible to your followers specifically
+  [290] Publish Post
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\posts\posts.dart (6 potential strings):
+  [70] Posts
+  [409] ${post.content.substring(0, 80)}...
+  [497] ${post.images.length}
+  [590] ${difference.inMinutes}m ago
+  [591] ${difference.inHours}h ago
+  [592] ${difference.inDays}d ago
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\posts\widgets\place_picker_screen.dart (3 potential strings):
+  [88] Select Location
+  [101] Search for a place...
+  [174] No places found
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\posts\widgets\post_detail_sheet.dart (15 potential strings):
+  [609] ${difference.inMinutes}m ago
+  [610] ${difference.inHours}h ago
+  [611] ${difference.inDays}d ago
+  [766] ${comment.likes.length}
+  [780] ${comment.dislikes.length}
+  [860] ${diff.inDays}d
+  [861] ${diff.inHours}h
+  [862] ${diff.inMinutes}m
+  [916] • ${_formatTimestamp(reply.timestamp)}
+  [931] ${reply.likes.length}
+  [945] ${reply.dislikes.length}
+  [966] ${diff.inDays}d
+  [967] ${diff.inHours}h
+  [968] ${diff.inMinutes}m
+  [1056] ${controller.replyingToUserName.value}
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\posts\widgets\post_media_box.dart (4 potential strings):
+  [109] Add Photos & Video
+  [116] Share what you saw
+  [158] Add Photo
+  [164] Add Video
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\search\search.dart (19 potential strings):
+  [101] Switch to ${searchController.currentLanguage.value ==
+  [189] ${locale.voiceSearch} (${searchController.currentLanguageName})
+  [230] ${searchController.recognizedText.value}
+  [417] ${locale.showMore} (${totalCategories - categories.length} ${locale.left})
+  [515] ${place.averageRating}
+  [603] ${locale.foundPlacesIn(count)}
+  [604] ${locale.foundPlacesFor(count)}
+  [610] ${locale.foundPlacesIn.replaceFirst(
+  [610] , count.toString())}
+  [611] ${locale.foundPlacesFor.replaceFirst(
+  [611] , count.toString())}
+  [960] Relevance
+  [963] Highest Rated
+  [966] Most Reviewed
+  [969] Most Liked
+  [972] Newest
+  [975] Name (A-Z)
+  [978] Name (Z-A)
+  [1000] Posts
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\subscription\subscription.dart (5 potential strings):
+  [284] ${appLocalizations.save} ${plan.savingsPercent}%
+  [349] ${appLocalizations.choose} ${plan.name.split(
+  [349] ).first}
+  [379] ${appLocalizations.bySubscribingAgree}
+  [393] ${appLocalizations.and}
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\subscription\widgets\subscription_status_section.dart (2 potential strings):
+  [72] ${appLocalizations.expires}: ${_formatDate(controller.subscriptionExpiry.value!)}
+  [178] ${appLocalizations.expires}: ${_formatDate(controller.subscriptionExpiry.value!)}
+
+c:\Users\pro\StudioProjects\reviews_app\lib\features\review\screens\wishlist\wishlist.dart (4 potential strings):
+  [75] Posts
+  [164] Error: ${snapshot.error}
+  [171] No saved posts yet
+  [174] Explore Posts
+
+c:\Users\pro\StudioProjects\reviews_app\lib\firebase_options.dart (19 potential strings):
+  [29] DefaultFirebaseOptions have not been configured for macos -
+  [30] you can reconfigure this by running the FlutterFire CLI again.
+  [34] DefaultFirebaseOptions have not been configured for windows -
+  [35] you can reconfigure this by running the FlutterFire CLI again.
+  [39] DefaultFirebaseOptions have not been configured for linux -
+  [40] you can reconfigure this by running the FlutterFire CLI again.
+  [44] DefaultFirebaseOptions are not supported for this platform.
+  [50] AIzaSyDofXbEoBBQdrfetRh5VlyQQWdJme2MZiM
+  [53] places-edd54
+  [54] places-edd54.firebaseapp.com
+  [55] places-edd54.firebasestorage.app
+  [56] G-N2B9DVKYGR
+  [60] AIzaSyCsvFsc98pH0uvmgWs8H56fEZmPiI5Oti8
+  [63] places-edd54
+  [64] places-edd54.firebasestorage.app
+  [68] AIzaSyAVpTXxxLiHtIeaCJ7yxdQFEiXleBAE3b0
+  [71] places-edd54
+  [72] places-edd54.firebasestorage.app
+  [73] com.example.reviewsApp
+
+c:\Users\pro\StudioProjects\reviews_app\lib\localization\app_localizations.dart (912 potential strings):
+  [107] ) && key !=
+  [119] ).replaceAll(
+  [135] Places
+  [136] Skip
+  [137] Done
+  [139] Submit
+  [141] Continue
+  [143] Logout
+  [146] Search in Store
+  [151] Discover Local Gems
+  [154] Share Your Honest Reviews
+  [157] Build a Trusted Community
+  [160] Your Location
+  [163] Could not load places
+  [167] Explore a world of unique places...
+  [170] Your insights help others...
+  [173] Join fellow explorers...
+  [178] First Name
+  [180] Last Name
+  [182] E-Mail
+  [184] Password
+  [186] New Password
+  [188] Username
+  [190] Gender
+  [192] Birth Date
+  [194] Phone Number
+  [196] Remember Me
+  [199] Forget Password?
+  [201] Sign In
+  [204] Create Account
+  [207] or sign in with
+  [210] or sign up with
+  [212] I agree to
+  [215] Privacy Policy
+  [217] Terms of use
+  [222] Resend Email
+  [225] Resend email in
+  [229] Welcome back,
+  [232] Login to continue reviewing your favorite places.
+  [238] Forget password
+  [246] Popular Places
+  [249] Good day for discovering
+  [252] Nawaf Alwajeeh
+  [256] Home
+  [258] Places
+  [263] Wishlist
+  [265] Profile
+  [269] Favorites
+  [272] Search for favorite place
+  [275] Whoops! Wishlist is Empty...
+  [281] Search Places
+  [284] Search places, categories...
+  [286] Cancel
+  [289] No places found
+  [292] Try searching with different keywords...
+  [294] Clear Search
+  [297] Browse Categories
+  [300] Trending Places
+  [303] All Categories
+  [305] View All
+  [308] Explore all categories
+  [313] Rating & Reviews
+  [316] Ratings and reviews are verified...
+  [323] No reviews found for this place.
+  [326] Comments
+  [329] No comments yet
+  [332] Be the first to comment!
+  [336] Description
+  [337] Tags
+  [340] Location on Map
+  [343] Location Coordinates
+  [347] Write a Review
+  [350] Edit Your Review
+  [353] Your Review (Submitted)
+  [356] Rate your experience *
+  [359] Share your experience... *
+  [362] Additional Questions
+  [364] Update Review
+  [366] Delete Review
+  [369] Are you sure you want to delete your review?...
+  [373] Place QR Code
+  [376] Scan to view this place
+  [378] Share PDF
+  [380] Save PDF
+  [385] Discover Places
+  [388] Create New Place
+  [391] Share your favorite spot with the community
+  [393] Edit Place
+  [396] Update your place information
+  [400] Place Name
+  [403] Enter the name of this place
+  [406] Select Category
+  [408] Place Address
+  [411] Place Description
+  [413] Change
+  [416] Select Address
+  [419] Tell us what makes this place special...
+  [422] Enter your phone number
+  [425] Website URL (Optional)
+  [430] Community Guidelines
+  [433] Please ensure your place is appropriate...
+  [438] Add Photos or Videos
+  [441] Add Videos
+  [449] Existing Photos
+  [452] New Photos
+  [457] Custom Questions (Optional)
+  [459] Add Question
+  [462] No custom questions added
+  [465] Tap the + button to add up to 4 optional questions
+  [467] Question
+  [470] Enter your question here...
+  [472] Answer Type
+  [474] Required
+  [476] Star Rating
+  [480] Text Answer
+  [485] Premium Features
+  [488] Unlock Premium
+  [491] Get unlimited access to premium features...
+  [494] Everything you need for the perfect review experience
+  [499] Subscription Status
+  [501] Manage
+  [504] Premium Member
+  [506] Expires
+  [508] ACTIVE
+  [510] Create Places
+  [512] Upgrade
+  [515] Premium Feature
+  [518] Upgrade to create unlimited places
+  [523] Internet is Connected
+  [526] No Internet Connection
+  [531] {fieldName} is required.
+  [535] Username is not valid.
+  [538] Invalid email address.
+  [541] Password must be at least 6 characters long...
+  [544] Invalid phone number format (12 digits required).
+  [547] Please enter a valid website URL...
+  [550] Profile
+  [553] Change Profile Picture
+  [556] Profile Information
+  [559] Personal Information
+  [561] User ID
+  [563] Phone Number
+  [565] Date of Birth
+  [567] Close Account
+  [569] Copied
+  [572] User ID copied to clipboard
+  [574] Not set
+  [575] Male
+  [577] Female
+  [579] Other
+  [584] Change Bio
+  [587] Click to add bio
+  [590] Use this space to tell others about yourself, what you love, etc.
+  [593] Profile information updated successfully
+  [596] Account
+  [599] Account Settings
+  [601] App Settings
+  [603] Dark Mode
+  [605] Light Mode
+  [608] Switch dark or light mode
+  [612] My Addresses
+  [615] Set shopping delivery address
+  [617] Bank Account
+  [620] Withdraw balance to registered bank account
+  [622] My Coupons
+  [625] List of all the discounted coupons
+  [628] Notifications
+  [631] Set any kind of notification message
+  [634] Account Privacy
+  [637] Manage data usage and connected accounts
+  [641] Load Data
+  [644] Upload Data to your Cloud Firebase
+  [646] Geolocation
+  [649] Set recommendation based on location
+  [651] Safe Mode
+  [654] Search result is safe for all ages
+  [657] HD Image Quality
+  [660] Set image quality to be seen
+  [665] Re-Authenticate User
+  [667] Verify
+  [670] Change Username
+  [673] Choose a unique username that represents you.
+  [676] e.g., john_doe123
+  [679] Change Phone Number
+  [682] Add your phone number for verification and contact purposes.
+  [685] e.g., +967 234 567 8900
+  [687] Change Name
+  [690] Use real name for easy verification. This name will appear on several pages.
+  [692] Select Gender
+  [695] Select Birth Date
+  [697] Selected
+  [700] No date selected
+  [703] Clear Selection
+  [704] Save
+  [709] Add New Address
+  [712] Pick Location from Map
+  [714] Address Name
+  [717] Home, Work, Office, etc.
+  [719] Street
+  [721] Postal Code
+  [722] City
+  [726] Country
+  [728] Save Address
+  [731] Location from Map
+  [734] Clear map location
+  [736] Coordinates
+  [739] Address from map
+  [741] Map Location
+  [746] Password Reset Email Sent
+  [752] Verify your email address!
+  [755] Congratulations! Your Account Awaits: Verify Your Email to Start Shopping and Experience a World of Unrivaled Deals and Personalized Offers.
+  [761] Your account successfully created!
+  [764] Welcome to Your Ultimate Shopping Destination: Your Account is Created, Unleash the Joy of Seamless Online Shopping!
+  [769] Password Reset Email Sent
+  [775] Verify your email address!
+  [778] Congratulations! Your Account Awaits: Verify Your Email to Start Shopping and Experience a World of Unrivaled Deals and Personalized Offers.
+  [784] Your account successfully created!
+  [787] Welcome to Your Ultimate Shopping Destination: Your Account is Created, Unleash the Joy of Seamless Online Shopping!
+  [792] Remove Question
+  [794] Loading...
+  [799] Loading reviews...
+  [802] Error loading reviews
+  [812] {count} reviews
+  [821] Stay updated with reviews and recommendations
+  [824] No notifications yet
+  [829] View Review
+  [831] Follow Back
+  [833] Featured
+  [839] Your Place is Featured!
+  [842] New Like on Your Place
+  [845] New Comment on Your Place
+  [848] New Reply to Your Comment
+  [851] Your Comment Got Liked
+  [854] New Review on Your Place
+  [857] Your Review Got Liked
+  [860] New Follower
+  [864] New Comment on Your Review
+  [866] Marked as Read
+  [869] Notification marked as read
+  [872] Mark all as read
+  [877] Reply Sent
+  [880] Your reply has been sent
+  [883] Failed to load notifications
+  [890] {placeName} is now featured on the homepage
+  [897] {userName} liked {placeName}
+  [906] {userName} commented on {placeName}
+  [915] {replierName} replied to your comment
+  [923] {userName} liked your comment
+  [930] {reviewerName} reviewed
+  [939] {userName} liked your review
+  [946] {followerName} started following you
+  [954] {commenterName} commented on your review
+  [961] List Your Business
+  [964] Get discovered by millions of customers and grow your business
+  [966] Get Started
+  [971] Popular Categories
+  [974] No categories found
+  [978] Scan QR Code
+  [981] Align QR code within the frame
+  [984] Processing QR Code...
+  [987] 🔍 Looking Up Place...
+  [990] Checking our database...
+  [992] ✅ Success!
+  [994] Scan Error
+  [996] Try Again
+  [999] Invalid QR Code
+  [1002] Unrecognized format.
+  [1004] View Details
+  [1007] No trending places found.
+  [1013] Redirecting to {placeName}
+  [1019] Retry
+  [1022] Be the first to write a review!
+  [1025] Unknown error occurred
+  [1028] Oh Snap!
+  [1031] Something went wrong. Please try again.
+  [1033] Error
+  [1035] Warning
+  [1038] Error Loading
+  [1041] Category Not Found
+  [1043] No Data Found
+  [1045] Tap to retry
+  [1048] Show more
+  [1050] Show less
+  [1052] Read more
+  [1054] Read less
+  [1056] View more
+  [1058] View less
+  [1067] تم حفظ {count} مكان
+  [1067] تم حفظ {count} أماكن
+  [1074] {count} place saved
+  [1074] {count} places saved
+  [1081] Voice Search
+  [1083] Listening...
+  [1087] View All Categories
+  [1089] Categories
+  [1091] Filter Places
+  [1093] Sort by
+  [1096] Minimum Rating
+  [1099] stars and above
+  [1102] Featured Places Only
+  [1104] Apply Filters
+  [1108] No categories available
+  [1112] Relevance
+  [1114] Highest Rated
+  [1116] Most Reviewed
+  [1118] Most Liked
+  [1120] Newest
+  [1122] Name (A-Z)
+  [1124] Name (Z-A)
+  [1127] Found {count} places in
+  [1130] Found {count} places for
+  [1135] ] ??
+  [1138] Type your answer...
+  [1140] Submit Review
+  [1143] Review text is required.
+  [1150] Contact Options
+  [1153] Choose how to contact
+  [1154] Call
+  [1156] WhatsApp
+  [1158] Message
+  [1161] No Messaging App
+  [1167] Install Messaging App
+  [1170] Get a messaging app from Play Store
+  [1172] Use WhatsApp
+  [1175] Send message via WhatsApp
+  [1177] Copy Number
+  [1180] Copy phone number to clipboard
+  [1183] Cannot Open Store
+  [1186] Please install a messaging app manually from Play Store
+  [1188] Store Error
+  [1191] Failed to open app store
+  [1193] Copy Failed
+  [1196] Could not copy phone number
+  [1199] WhatsApp is not installed
+  [1202] Failed to open WhatsApp
+  [1205] Failed to make call
+  [1208] Failed to launch phone options
+  [1211] Could not make call to
+  [1214] Message Failed
+  [1217] Could not open messaging app
+  [1220] Cannot Open Link
+  [1223] Could not launch the website
+  [1227] Today
+  [1229] Yesterday
+  [1231] days ago
+  [1233] weeks ago
+  [1235] week ago
+  [1237] Unknown date
+  [1251] ${difference.inDays} $daysAgo
+  [1255] $weeks $weekText
+  [1269] Places Reviews Premium
+  [1272] Unlimited place reviews & ratings
+  [1275] Advanced search & filtering
+  [1278] Priority customer support
+  [1282] Exclusive insider recommendations
+  [1285] Ad-free experience
+  [1288] Early access to new features
+  [1290] Choose
+  [1293] ✨ 7-day free trial • Cancel anytime • No hidden fees
+  [1296] By subscribing, you agree to our
+  [1299] Terms of Service
+  [1301] Need Help?
+  [1304] Our premium subscription gives you unlimited access to all features. You can cancel anytime during your free trial without being charged.
+  [1306] Got it
+  [1310] Subscription Details
+  [1313] You have an active Premium subscription.
+  [1316] With Premium you can:
+  [1319] Create unlimited places
+  [1322] Access advanced features
+  [1325] Get priority support
+  [1327] Close
+  [1330] Hide
+  [1331] Show
+  [1336] Reply to Review
+  [1339] Reply added successfully
+  [1342] Failed to add reply
+  [1343] Send
+  [1346] Edit
+  [1348] Delete
+  [1350] Edit Comment
+  [1353] Edit your comment...
+  [1356] Delete Comment
+  [1359] Are you sure you want to delete this comment?
+  [1362] Reply to comment
+  [1365] Write your reply...
+  [1368] Type your reply...
+  [1371] Add a new comment...
+  [1373] Replying to
+  [1375] Just now
+  [1377] m ago
+  [1379] h ago
+  [1381] mo ago
+  [1384] Share Failed
+  [1386] Save Failed
+  [1389] Permission Required
+  [1392] Storage permission is required to save PDF files. Please enable it in app settings.
+  [1394] Open Settings
+  [1396] File Exists
+  [1399] A PDF with this name already exists. Would you like to overwrite it?
+  [1401] Overwrite
+  [1404] File overwritten successfully
+  [1408] Gallery
+  [1410] Search photos
+  [1412] Recent Places
+  [1414] Collections
+  [1417] All Place Photos
+  [1422] Collection Photos
+  [1425] No photos found in this collection.
+  [1428] Uncategorized
+  [1433] Additional Answers:
+  [1435] Not answered
+  [1443] Choose Location
+  [1446] Search for an address...
+  [1449] Search for places, addresses...
+  [1452] Current Location
+  [1454] Nearby Places
+  [1457] Search results for
+  [1460] Loading Places...
+  [1463] Finding the best places around you
+  [1466] Filter by Category
+  [1468] Clear
+  [1471] places displayed
+  [1473] No Places
+  [1477] No places found in {categoryName} category
+  [1483] Selected Location
+  [1486] Tap on the map to select a location
+  [1489] Location Address
+  [1492] Confirm Location
+  [1494] Map Type
+  [1496] Default
+  [1498] Satellite
+  [1500] Terrain
+  [1502] Hybrid
+  [1504] Loading Map...
+  [1507] Loading your location...
+  [1510] Please wait while we set up your map
+  [1514] Stop Listening
+  [1519] Choose Language
+  [1522] Select your preferred language
+  [1524] English
+  [1526] Arabic
+  [1529] Authentication Required
+  [1532] Please Sign In
+  [1535] Update Success
+  [1537] Update Failed
+  [1539] Name Updated
+  [1541] Phone Updated
+  [1544] Username Updated
+  [1547] Gender Updated
+  [1550] Birth Date Updated
+  [1553] Address Selected
+  [1555] Address Saved
+  [1558] Location Selected
+  [1560] Place Created
+  [1562] Place Updated
+  [1564] Place Deleted
+  [1567] Review Submitted
+  [1570] Review Updated
+  [1573] Review Deleted
+  [1576] Favorite Added
+  [1579] Favorite Removed
+  [1581] No Internet
+  [1584] We are updating your information...
+  [1587] Your name has been updated
+  [1590] We are updating your phone number...
+  [1593] Your phone number has been updated
+  [1596] We are updating your username...
+  [1599] Your username has been updated
+  [1602] We are updating your gender...
+  [1605] Your gender has been updated
+  [1608] We are updating your birth date...
+  [1611] Your birth date has been updated
+  [1614] Please select your birth date
+  [1617] Address Not Found
+  [1620] Storing Address...
+  [1623] Your address has been saved
+  [1626] Map Location Selected
+  [1629] Failed to load favorites
+  [1632] Added to wishlist
+  [1636] Removed from wishlist
+  [1639] Creating new place...
+  [1642] Uploading photos...
+  [1645] Your new place has been created
+  [1648] Updating place...
+  [1651] Place has been updated
+  [1654] Deleting place...
+  [1657] Place has been deleted
+  [1660] Location Missing
+  [1663] Please use map picker
+  [1665] No Images
+  [1668] Please select at least one image
+  [1671] Category Missing
+  [1674] Please select a valid category
+  [1676] Limit Reached
+  [1679] You can only add up to 4 questions
+  [1682] Creating new category...
+  [1685] Category Name Required
+  [1688] Please enter category name
+  [1691] Duplicate Category
+  [1694] Category already exists
+  [1697] Category Created
+  [1700] Data not saved
+  [1703] Could not save information
+  [1706] Delete Account
+  [1709] Are you sure you want to delete your account?
+  [1711] Processing...
+  [1714] Account Deleted
+  [1717] Permission Denied
+  [1720] Please allow access to photos
+  [1723] Profile image updated
+  [1726] Login Required
+  [1729] Please login to use this feature
+  [1734] Failed to load favorites: {error}
+  [1740] Uploading photos...
+  [1748] Your new place {title} has been created!
+  [1754] Place {title} has been updated!
+  [1760] Place updated!
+  [1766] Place {title} has been deleted
+  [1772] Category {name} created
+  [1777] Image Deleted
+  [1781] Image successfully deleted from your cloud storage
+  [1784] Delete Place?
+  [1789] Are you sure you want to delete
+  [1789] ? This action cannot be undone.
+  [1796] Image URL removed from list.
+  [1799] Sign In Required
+  [1802] Please sign in to like this place.
+  [1805] Failed to Toggle Like
+  [1808] Stream Error
+  [1811] Upload Failed!
+  [1816] Could not upload place images: {error}
+  [1822] Image Limit Reached
+  [1827] You can only upload a maximum of {maxImages} images.
+  [1833] Image Selection Failed
+  [1838] Could not select images: {error}
+  [1845] Uploading {count} photos for Place ID: {placeId}...
+  [1853] Please select a location for the place.
+  [1856] Delete Failed
+  [1860] Form validation failed
+  [1863] No Images
+  [1867] Please sign in or create an account to save your favorite places.
+  [1872] Logging you in...
+  [1876] Entering as guest...
+  [1881] Could not skip login. Please check your connection or try again: {error}
+  [1888] Processing your request...
+  [1891] Email Sent
+  [1895] Email Link Sent to Reset your Password
+  [1901] We are processing your information...
+  [1905] Accept Privacy Policy
+  [1909] In order to create account, you must have to read and accept the Privacy Policy & Terms of Use.
+  [1913] Congratulations
+  [1917] Your account has been created! Verify email to continue.
+  [1922] Please Check your inbox and verify your email.
+  [1926] Your account has been created
+  [1931] Submitting Review...
+  [1935] Please sign in or create an account to add your review.
+  [1939] Rating Required
+  [1943] Please select a star rating for your experience.
+  [1947] Submission Success!
+  [1951] Your review has been successfully updated.
+  [1955] Your review has been submitted.
+  [1959] Submission Failed
+  [1963] Review Required
+  [1967] Please write your review text.
+  [1971] Answer Required
+  [1977] Please answer the required question: {question}
+  [1983] Deleting Review...
+  [1987] Review deleted successfully.
+  [1992] Microphone Permission Required
+  [1996] Please enable microphone permission to use voice search.
+  [2000] Voice Search Unavailable
+  [2004] Speech recognition is not available on this device.
+  [2007] Speech Error
+  [2011] Could not start voice recognition. Please try again.
+  [2014] Try adjusting your filters to see more results.
+  [2017] Search Error
+  [2021] Creating new places is a premium feature.
+  [2025] Upgrade to Premium to unlock:
+  [2029] Unlimited place creation
+  [2033] Advanced review features
+  [2037] Priority support
+  [2040] Maybe Later
+  [2043] Upgrade Now
+  [2046] Place Not Found
+  [2053] Failed to load recent featured images: {error}
+  [2059] Featured Places
+  [2063] Unknown Category
+  [2066] Comment added successfully
+  [2069] Failed To Add Comment
+  [2075] Comment updated successfully
+  [2080] Comment deleted successfully
+  [2085] Oh Snap!
+  [2090] Failed to update comment: {error}
+  [2097] Oh Snap!
+  [2102] Failed to delete comment: {error}
+  [2108] Oh Snap!
+  [2113] Failed to react to comment: {error}
+  [2119] You must be logged in to react
+  [2124] Failed to react to reply: {error}
+  [2130] Loading Error
+  [2133] Filter Error
+  [2137] Could not filter places by category
+  [2141] No places found for the selected category
+  [2145] Location Required
+  [2149] Please wait for your location to load
+  [2153] Could not load nearby places
+  [2158] Found {count} places nearby
+  [2165] No places found within {distance}km
+  [2171] Could not load location details
+  [2175] Getting location...
+  [2179] Location name not found
+  [2183] Unknown Location
+  [2186] Search Result
+  [2190] Location from search
+  [2194] Google Places location
+  [2197] Google Places
+  [2200] Search System
+  [2204] App initialization error
+  [2208] Speech initialization error
+  [2212] Enhanced search error
+  [2216] Suggestion selection error
+  [2220] Initial Location Fetch Error
+  [2224] Live Location Stream Error
+  [2228] Reverse Geocoding Error
+  [2232] Google Places search error
+  [2236] Error loading nearby places
+  [2240] Image Viewer
+  [2243] Download Image
+  [2246] Image downloaded successfully
+  [2249] Failed to download image
+  [2251] Share Image
+  [2254] Save to Gallery
+  [2256] Zoomed
+  [2259] Image shared successfully
+  [2262] Failed to share image
+  [2265] Allow Permission
+  [2268] Double tap to zoom
+  [2270] Pinch to zoom
+  [2272] Tap to close
+  [2274] View Original
+  [2278] Failed to load image
+  [2282] Swipe left or right to view other images
+  [2285] You Selected
+  [2288] All Languages
+  [2291] Search
+  [2295] Directions
+  [2299] Directions Found
+  [2303] Route to {placeName} is ready
+  [2308] No Route Found
+  [2312] Could not find a route to this location
+  [2316] Could not fetch directions
+  [2327] Distance
+  [2332] Search Filters
+  [2336] Search in this area
+  [2340] Redo search in this area
+  [2344] Distance Radius
+  [2347] Select Area
+  [2350] Select City
+  [2354] Select Country
+  [2358] Filter by Area
+  [2361] Clear Filters
+  [2365] Active Filters
+  [2369] No filters active
+  [2373] {count} results found
+  [2377] Within 1 km
+  [2380] Within 5 km
+  [2383] Within 10 km
+  [2386] Within 25 km
+  [2389] Within 50 km
+  [2392] Custom Radius
+  [2395] Any Distance
+  [2399] All Areas
+  [2402] Popular Areas
+  [2405] Recent Areas
+  [2408] Search city...
+  [2412] Quick Filters
+  [2415] Nearby Only
+  [2418] Most Popular
+  [2422] Recently Added
+  [2426] Map Controls
+  [2430] Search History
+  [2434] Saved Locations
+  [2437] Cluster View
+  [2440] List View
+  [2444] Explore This Area
+  [2448] Showing {count} results
+  [2452] Filter Presets
+  [2455] City-wide
+  [2458] Search Radius
+  [2461] km away
+  [2463] m awat
+  [2467] Open Email App
+  [2473] Could not open email app
+  [2477] Creators
+  [2479] Top Creators
+  [2482] Popular Creators
+  [2484] Most Places
+  [2486] Followers
+  [2488] Following
+  [2491] No creators found
+  [2496] Creator Places
+  [2499] No places created yet
+  [2501] Creator
+  [2505] Follow
+  [2507] Unfollow
+  [2519] Users who liked
+  [2522] Users who viewed
+  [2525] Error loading users
+  [2527] No likes yet
+  [2530] Be the first to like
+  [2532] No views yet
+  [2535] Be the first to view
+  [2538] Places
+  [2541] Top Rated
+  [2544] Most Followers
+  [2548] Followers
+  [2550] Following
+  [2553] Views
+  [2554] View
+  [2556] Place
+  [2559] Discover and follow interesting creators
+  [2562] Explore Creators
+  [2565] Not following anyone yet
+  [2569] No followers yet
+  [2572] Error loading followers
+  [2576] Pick Photos
+  [2578] Pick Video
+  [2581] Upload photos and up to 5 videos
+  [2583] Video
+  [2586] Video saved to gallery
+  [2589] Failed to save video
+  [2592] Error playing video
+  [2597] Uploading videos...
+  [2600] You can only upload up to 5 videos
+  [2603] Video upload failed
+  [2606] Please select place location on the map
+  [2609] Please select at least one image
+  [2612] Please select a category
+  [2615] My Chats
+  [2618] No conversations yet
+  [2621] Start chatting with creators and friends!
+  [2624] Search chats...
+  [2626] Online
+  [2628] Offline
+  [2631] Type a message...
+  [2636] Please sign in to follow creators
+  [2639] You cannot follow yourself
+  [2641] Unfollowed
+  [2643] Following
+  [2648] You unfollowed {name}
+  [2654] Started following you
+  [2659] You are now following {name}
+  [2666] Permissions Required
+  [2672] Video too large
+  [2675] Please select a video smaller than 100MB
+  [2678] Error Picking Video
+  [2681] Compression Error
+  [2683] Upload Error
+  [2687] Guest User
+  [2691] Continue
+  [2697] Upload photos and up to 5 videos
+  [2699] Add Photo
+  [2701] Add Video
+  [2706] Failed to share QR code: {error}
+  [2710] Please grant storage permission to save PDF files
+  [2713] A PDF with this name already exists. Would you like to overwrite it?
+  [2716] QR Code PDF saved successfully
+  [2719] Failed to save QR code: {error}
+  [2727] {placeTitle} - QR Code
+  [2732] Sent a message
+  [2739] Failed to load video
+  [2742] Connection Timeout: Video is taking too long to respond. Please check your internet.
+  [2745] Permission denied to access the video.
+  [2748] Invalid video source or unsupported format.
+  [2750] Retry Loading
+  [2753] Decrease Volume
+  [2758] Increase Volume
+  [2759] Play
+  [2761] Pause
+  [2764] Chat
+  [2766] Attach File
+  [2768] Take Photo
+  [2773] Creator not found
+  [2780] Share your profile to get followers
+  [2784] Notification
+  [2787] Notification Settings
+  [2789] New Place
+  [2792] New Place from {creatorName}
+  [2795] {creatorName} just added a new place: {placeName}
+  [2800] New Message
+  [2833] Upload up to {maxImages} photos and {maxVideos} videos of this place
+  [2840] Add Photos and Videos
+  [2844] Existing Videos
+  [2847] New Videos
+  [2854] Video saved to gallery
+  [2858] Place
+  [2860] Places
+  [2871] $count أماكن
+  [2873] $count مكاناً
+  [2877] $count $placeSingular
+  [2877] $count $placesPlural
+  [2884] Error loading creators
+  [2887] Just now
+  [2889] m ago
+  [2891] h ago
+  [2893] d ago
+  [2895] w ago
+  [2905] ${difference.inMinutes}$minutesAgoShort
+  [2907] ${difference.inHours}$hoursAgoShort
+  [2909] ${difference.inDays}$daysAgoShort
+  [2917] Filters
+  [2920] Highest Rating
+  [2922] Most Reviews
+  [2924] Most Viewed
+  [2926] Min Rating
+  [2929] Only with Photos
+  [2932] Only with Videos
+  [2934] Reset
+  [2936] Apply
+  [2938] Layout
+  [2943] Feed Your Account
+  [2946] Identification Code
+  [2948] Amount
+  [2951] Add amount to my account
+  [2953] Ready
+  [2955] Balance
+  [2958] Recharge Instructions
+  [2960] Kuraimi
+  [2962] Jawal
+  [2967] Failed to create post
+  [2970] Failed to toggle save
+  [2973] Failed to increment share count
+  [2976] Failed to update post
+  [2979] Failed to toggle comment like
+  [2982] Failed to toggle comment dislike
+  [2987] An unexpected error occurred. Please try again.
+  [2990] The email address is already registered. Please use a different email.
+  [2993] The email address provided is invalid. Please enter a valid email.
+  [2996] The password is too weak. Please choose a stronger password.
+  [2999] This user account has been disabled. Please contact support for assistance.
+  [3002] Invalid login details. User not found.
+  [3005] Incorrect password. Please check your password and try again.
+  [3008] Invalid login credentials. Please double-check your information.
+  [3011] Too many requests. Please try again later.
+  [3014] Invalid argument provided to the authentication method.
+  [3017] Incorrect password. Please try again.
+  [3020] The provided phone number is invalid.
+  [3023] The sign-in provider is disabled for your Firebase project.
+  [3026] The Firebase session cookie has expired. Please sign in again.
+  [3029] The provided user ID is already in use by another user.
+  [3032] Sign-in failed. Please try again.
+  [3035] Network request failed. Please check your internet connection.
+  [3038] Internal error. Please try again later.
+  [3041] Invalid verification code. Please enter a valid code.
+  [3044] Invalid verification ID. Please request a new verification code.
+  [3047] Quota exceeded. Please try again later.
+  [3052] Reviews Notifications
+  [3055] Notifications for reviews, comments, and follows
+  [3058] New Notification
+  [3062] Saved Posts
+  [3065] Your Collection
+  [3067] saved post
+  [3070] saved posts
+  [3073] No Saved Posts
+  [3078] Explore Posts
+  [3083] Error loading user reaction
+  [3086] Comment deleted
+  [3089] Comment updated
+  [3091] Reply deleted
+  [3093] Reply updated
+  [3096] No comments yet. Be the first!
+  [3101] Content Required
+  [3105] Please write something about your experience
+  [3108] Publishing your review...
+  [3110] Untitled Post
+  [3113] Your Post has been published
+  [3116] Please sign in to comment
+  [3119] Please sign in to like posts
+  [3122] Please sign in to save posts
+  [3125] No posts from this creator yet.
+  [3127] Clear Filter
+  [3129] No Posts yet
+  [3132] Be the first to post
+  [3135] Create First Post
+  [3146] Error: $error
+  [3150] Cleaned
+  [3153] Unwanted categories removed from database.
+  [3157] Be Respectful
+  [3160] Treat all places and users with respect. No hate speech or discrimination.
+  [3163] Appropriate Content
+  [3166] Only upload appropriate images and videos. No explicit or offensive content.
+  [3169] Accurate Information
+  [3172] Provide truthful and accurate details about places. No misleading information.
+  [3175] Respect Copyright
+  [3178] Only upload content you own or have permission to use.
+  [3180] No Spam
+  [3183] Avoid duplicate places, spam, or promotional content.
+  [3185] Report Issues
+  [3188] Report any inappropriate content or violations you encounter.
+  [3190] I Understand
+  [3201] saved posts
+  [3227] View Place
+  [3234] Add a comment...
+  [3237] Likes
+  [3243] Filter by Creator
+  [3246] Search creators...
+  [3260] Liked by
+  [3262] Edit Post
+  [3266] Content
+  [3268] Delete Post
+  [3271] Are you sure you want to delete this post?
+  [3276] View {count} replies
+
+Total found: 1444

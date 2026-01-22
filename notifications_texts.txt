@@ -1,0 +1,424 @@
+{
+  "@@locale": "en",
+  
+  // Notification Titles (unchanged)
+  "notificationTitlePlaceFeatured": "Your Place is Featured!",
+  "notificationTitlePlaceLiked": "New Like on Your Place",
+  "notificationTitleNewComment": "New Comment on Your Place",
+  "notificationTitleReply": "New Reply to Your Comment",
+  "notificationTitleCommentLiked": "Your Comment Got Liked",
+  "notificationTitleNewReview": "New Review on Your Place",
+  "notificationTitleReviewLiked": "Your Review Got Liked",
+  "notificationTitleNewFollower": "New Follower",
+  "notificationTitleNewCommentOnReview": "New Comment on Your Review",
+  
+  // Enhanced Notification Bodies with actual content
+  "notificationBodyPlaceFeatured": "{placeName} is now featured on the homepage",
+  "@notificationBodyPlaceFeatured": {
+    "placeholders": {
+      "placeName": { "type": "String" }
+    }
+  },
+  
+  "notificationBodyPlaceLiked": "{userName} liked your place \"{placeTitle}\"",
+  "@notificationBodyPlaceLiked": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "placeTitle": { "type": "String" }
+    }
+  },
+  
+  // ENHANCED: Includes what the user commented
+  "notificationBodyNewComment": "{userName} commented on your place \"{placeTitle}\": \"{commentText}\"",
+  "@notificationBodyNewComment": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "placeTitle": { "type": "String" },
+      "commentText": { "type": "String" }
+    }
+  },
+  
+  "notificationBodyReply": "{replierName} replied to your comment: \"{replyText}\"",
+  "@notificationBodyReply": {
+    "placeholders": {
+      "replierName": { "type": "String" },
+      "replyText": { "type": "String" }
+    }
+  },
+  
+  "notificationBodyCommentLiked": "{userName} liked your comment: \"{commentText}\"",
+  "@notificationBodyCommentLiked": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "commentText": { "type": "String" }
+    }
+  },
+  
+  // ENHANCED: Includes what the reviewer said
+  "notificationBodyNewReview": "{reviewerName} reviewed \"{placeTitle}\": \"{reviewText}\"",
+  "@notificationBodyNewReview": {
+    "placeholders": {
+      "reviewerName": { "type": "String" },
+      "placeTitle": { "type": "String" },
+      "reviewText": { "type": "String" }
+    }
+  },
+  
+  "notificationBodyReviewLiked": "{userName} liked your review: \"{reviewText}\"",
+  "@notificationBodyReviewLiked": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "reviewText": { "type": "String" }
+    }
+  },
+  
+  "notificationBodyNewFollower": "{followerName} started following you",
+  "@notificationBodyNewFollower": {
+    "placeholders": {
+      "followerName": { "type": "String" }
+    }
+  },
+  
+  // ENHANCED: Includes the comment on your review
+  "notificationBodyNewCommentOnReview": "{commenterName} commented on your review: \"{commentText}\"",
+  "@notificationBodyNewCommentOnReview": {
+    "placeholders": {
+      "commenterName": { "type": "String" },
+      "commentText": { "type": "String" }
+    }
+  },
+  
+  // Text truncation helper
+  "truncatedText": "...",
+  
+  // General texts
+  "notificationBodyWithRating": "{reviewerName} gave {rating}★ to \"{placeTitle}\": \"{reviewText}\"",
+  "@notificationBodyWithRating": {
+    "placeholders": {
+      "reviewerName": { "type": "String" },
+      "rating": { "type": "int" },
+      "placeTitle": { "type": "String" },
+      "reviewText": { "type": "String" }
+    }
+  }
+}
+
+{
+  "@@locale": "ar",
+  
+  // Notification Titles (unchanged)
+  "notificationTitlePlaceFeatured": "مكانك مميز الآن!",
+  "notificationTitlePlaceLiked": "إعجاب جديد بمكانك",
+  "notificationTitleNewComment": "تعليق جديد على مكانك",
+  "notificationTitleReply": "رد جديد على تعليقك",
+  "notificationTitleCommentLiked": "تم الإعجاب بتعليقك",
+  "notificationTitleNewReview": "مراجعة جديدة على مكانك",
+  "notificationTitleReviewLiked": "تم الإعجاب بمراجعتك",
+  "notificationTitleNewFollower": "متابع جديد",
+  "notificationTitleNewCommentOnReview": "تعليق جديد على مراجعتك",
+  
+  // Enhanced Notification Bodies with actual content
+  "notificationBodyPlaceFeatured": "{placeName} مميز الآن على الصفحة الرئيسية",
+  "@notificationBodyPlaceFeatured": {
+    "placeholders": {
+      "placeName": { "type": "String" }
+    }
+  },
+  
+  "notificationBodyPlaceLiked": "أعجب {userName} بمكانك \"{placeTitle}\"",
+  "@notificationBodyPlaceLiked": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "placeTitle": { "type": "String" }
+    }
+  },
+  
+  // ENHANCED: Includes what the user commented
+  "notificationBodyNewComment": "علق {userName} على مكانك \"{placeTitle}\": \"{commentText}\"",
+  "@notificationBodyNewComment": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "placeTitle": { "type": "String" },
+      "commentText": { "type": "String" }
+    }
+  },
+  
+  "notificationBodyReply": "رد {replierName} على تعليقك: \"{replyText}\"",
+  "@notificationBodyReply": {
+    "placeholders": {
+      "replierName": { "type": "String" },
+      "replyText": { "type": "String" }
+    }
+  },
+  
+  "notificationBodyCommentLiked": "أعجب {userName} بتعليقك: \"{commentText}\"",
+  "@notificationBodyCommentLiked": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "commentText": { "type": "String" }
+    }
+  },
+  
+  // ENHANCED: Includes what the reviewer said
+  "notificationBodyNewReview": "قيم {reviewerName} المكان \"{placeTitle}\": \"{reviewText}\"",
+  "@notificationBodyNewReview": {
+    "placeholders": {
+      "reviewerName": { "type": "String" },
+      "placeTitle": { "type": "String" },
+      "reviewText": { "type": "String" }
+    }
+  },
+  
+  "notificationBodyReviewLiked": "أعجب {userName} بمراجعتك: \"{reviewText}\"",
+  "@notificationBodyReviewLiked": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "reviewText": { "type": "String" }
+    }
+  },
+  
+  "notificationBodyNewFollower": "بدأ {followerName} متابعتك",
+  "@notificationBodyNewFollower": {
+    "placeholders": {
+      "followerName": { "type": "String" }
+    }
+  },
+  
+  // ENHANCED: Includes the comment on your review
+  "notificationBodyNewCommentOnReview": "علق {commenterName} على مراجعتك: \"{commentText}\"",
+  "@notificationBodyNewCommentOnReview": {
+    "placeholders": {
+      "commenterName": { "type": "String" },
+      "commentText": { "type": "String" }
+    }
+  },
+  
+  // Text truncation helper
+  "truncatedText": "...",
+  
+  // General texts
+  "notificationBodyWithRating": "أعطى {reviewerName} {rating}★ للمكان \"{placeTitle}\": \"{reviewText}\"",
+  "@notificationBodyWithRating": {
+    "placeholders": {
+      "reviewerName": { "type": "String" },
+      "rating": { "type": "int" },
+      "placeTitle": { "type": "String" },
+      "reviewText": { "type": "String" }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+// Helper method to truncate long text
+String _truncateText(String text, {int maxLength = 100}) {
+  if (text.length <= maxLength) return text;
+  
+  final truncatedText = _localizedValues[locale.languageCode]?['truncatedText'] ?? '...';
+  return '${text.substring(0, maxLength)}$truncatedText';
+}
+
+// ENHANCED: Includes what the user commented
+String notificationBodyNewComment(String userName, String placeTitle, String commentText) {
+  final template = _localizedValues[locale.languageCode]?['notificationBodyNewComment'] ??
+      '{userName} commented on your place "{placeTitle}": "{commentText}"';
+  
+  final truncatedComment = _truncateText(commentText);
+  
+  return template
+      .replaceAll('{userName}', userName)
+      .replaceAll('{placeTitle}', placeTitle)
+      .replaceAll('{commentText}', truncatedComment);
+}
+
+// ENHANCED: Includes what the reviewer said
+String notificationBodyNewReview(String reviewerName, String placeTitle, String reviewText, {int? rating}) {
+  if (rating != null) {
+    final template = _localizedValues[locale.languageCode]?['notificationBodyWithRating'] ??
+        '{reviewerName} gave {rating}★ to "{placeTitle}": "{reviewText}"';
+    
+    final truncatedReview = _truncateText(reviewText);
+    
+    return template
+        .replaceAll('{reviewerName}', reviewerName)
+        .replaceAll('{rating}', rating.toString())
+        .replaceAll('{placeTitle}', placeTitle)
+        .replaceAll('{reviewText}', truncatedReview);
+  } else {
+    final template = _localizedValues[locale.languageCode]?['notificationBodyNewReview'] ??
+        '{reviewerName} reviewed "{placeTitle}": "{reviewText}"';
+    
+    final truncatedReview = _truncateText(reviewText);
+    
+    return template
+        .replaceAll('{reviewerName}', reviewerName)
+        .replaceAll('{placeTitle}', placeTitle)
+        .replaceAll('{reviewText}', truncatedReview);
+  }
+}
+
+// ENHANCED: Includes what the replier said
+String notificationBodyReply(String replierName, String replyText) {
+  final template = _localizedValues[locale.languageCode]?['notificationBodyReply'] ??
+      '{replierName} replied to your comment: "{replyText}"';
+  
+  final truncatedReply = _truncateText(replyText);
+  
+  return template
+      .replaceAll('{replierName}', replierName)
+      .replaceAll('{replyText}', truncatedReply);
+}
+
+// ENHANCED: Includes your comment that got liked
+String notificationBodyCommentLiked(String userName, String commentText) {
+  final template = _localizedValues[locale.languageCode]?['notificationBodyCommentLiked'] ??
+      '{userName} liked your comment: "{commentText}"';
+  
+  final truncatedComment = _truncateText(commentText);
+  
+  return template
+      .replaceAll('{userName}', userName)
+      .replaceAll('{commentText}', truncatedComment);
+}
+
+// ENHANCED: Includes your review that got liked
+String notificationBodyReviewLiked(String userName, String reviewText) {
+  final template = _localizedValues[locale.languageCode]?['notificationBodyReviewLiked'] ??
+      '{userName} liked your review: "{reviewText}"';
+  
+  final truncatedReview = _truncateText(reviewText);
+  
+  return template
+      .replaceAll('{userName}', userName)
+      .replaceAll('{reviewText}', truncatedReview);
+}
+
+// ENHANCED: Includes the comment on your review
+String notificationBodyNewCommentOnReview(String commenterName, String commentText) {
+  final template = _localizedValues[locale.languageCode]?['notificationBodyNewCommentOnReview'] ??
+      '{commenterName} commented on your review: "{commentText}"';
+  
+  final truncatedComment = _truncateText(commentText);
+  
+  return template
+      .replaceAll('{commenterName}', commenterName)
+      .replaceAll('{commentText}', truncatedComment);
+}
+
+// New method for post comments
+String notificationBodyNewPostComment(String userName, String postTitle, String commentText) {
+  final template = _localizedValues[locale.languageCode]?['notificationBodyNewPostComment'] ??
+      '{userName} commented on your post "{postTitle}": "{commentText}"';
+  
+  final truncatedComment = _truncateText(commentText);
+  
+  return template
+      .replaceAll('{userName}', userName)
+      .replaceAll('{postTitle}', postTitle)
+      .replaceAll('{commentText}', truncatedComment);
+}
+
+// New method for post replies
+String notificationBodyPostReply(String replierName, String postTitle, String replyText) {
+  final template = _localizedValues[locale.languageCode]?['notificationBodyPostReply'] ??
+      '{replierName} replied to your comment on post "{postTitle}": "{replyText}"';
+  
+  final truncatedReply = _truncateText(replyText);
+  
+  return template
+      .replaceAll('{replierName}', replierName)
+      .replaceAll('{postTitle}', postTitle)
+      .replaceAll('{replyText}', truncatedReply);
+}
+
+
+
+
+
+{
+  "notificationBodyNewPostComment": "{userName} commented on your post \"{postTitle}\": \"{commentText}\"",
+  "@notificationBodyNewPostComment": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "postTitle": { "type": "String" },
+      "commentText": { "type": "String" }
+    }
+  },
+  "notificationBodyPostReply": "{replierName} replied to your comment on post \"{postTitle}\": \"{replyText}\"",
+  "@notificationBodyPostReply": {
+    "placeholders": {
+      "replierName": { "type": "String" },
+      "postTitle": { "type": "String" },
+      "replyText": { "type": "String" }
+    }
+  }
+}
+
+
+
+{
+  "notificationBodyNewPostComment": "علق {userName} على منشورك \"{postTitle}\": \"{commentText}\"",
+  "@notificationBodyNewPostComment": {
+    "placeholders": {
+      "userName": { "type": "String" },
+      "postTitle": { "type": "String" },
+      "commentText": { "type": "String" }
+    }
+  },
+  "notificationBodyPostReply": "رد {replierName} على تعليقك في منشور \"{postTitle}\": \"{replyText}\"",
+  "@notificationBodyPostReply": {
+    "placeholders": {
+      "replierName": { "type": "String" },
+      "postTitle": { "type": "String" },
+      "replyText": { "type": "String" }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+"Excellent progress on the UI structure, but we need to move from 'Mock' to 'Production' immediately. Please refactor the Admin Dashboard and its related screens to be fully functional and visually premium by following these requirements:
+
+1. Real-Time Statistics:
+
+Replace all hardcoded stats (1.2k, 5, 850) with real-time counts from Firestore using StreamBuilder or a dedicated AdminController.
+
+Fetch counts for: Total Users from Users collection, Total Places from Places, and Total Active Reports.
+
+2. Visual UI Enhancement (Premium Look):
+
+Apply Glassmorphism effect to all Stat Cards using BackdropFilter and thin white borders.
+
+Replace solid colors with Linear Gradients (using our AppColors.primary and a lighter shade).
+
+Ensure all lists have a Shimmer Loading Effect while fetching data from Firebase to avoid a blank screen.
+
+3. Full Logic Integration:
+
+Ensure the Search Bar in User Management is reactive and optimized.
+
+Verify that the Delete and Unhide actions in ReportedContentScreen provide immediate feedback and refresh the UI state without manual reloads.
+
+Connect the God Mode delete button in PlaceDetails directly to the ReportRepository delete method.
+
+4. Localization & Safety:
+
+Ensure all strings are using loc.adminPanel and other keys from our ARB files.
+
+Wrap all critical Admin actions in a secondary isAdmin check at the controller level for maximum security.
+
+Please provide the final, complete, and clean code for all updated files now."
